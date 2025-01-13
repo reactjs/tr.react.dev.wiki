@@ -2,10 +2,12 @@
 
 1. #397'de cevirisi yapilacak iceriklerin listesi var.
 2. Birisi bir icerigi cevirmek istedigini belirttiginde, ilgili maddenin yanina parantez icinde (@alioguzhan) seklinde
-   kullanicinin adini yazip kaydediyoruz.
-3. Icerik icin PR acilacaktir. PR'i review edip merge ettikten sonra tekrar #397'ye geri donup ilgili maddeyi:
+   kullanicinin adini yazip kaydediyoruz
+3. Icerik icin PR acilacaktir. PR'i review edip merge ettikten sonra tekrar [#397](https://github.com/reactjs/tr.react.dev/issues/397)'ye geri donup ilgili maddeyi:
+
     - [x] (@alioguzhan) seklinde isaretleyip kaydediyoruz. (tick atmayi unutmayin)
-4. Arada bir upstream'den guncellemeler geliyor. (#591) gibi. Burada
+
+4. Arada bir upstream'den guncellemeler geliyor. [#591](https://github.com/reactjs/tr.react.dev/pull/591) gibi. Burada
    conflictler olabiliyor. Bu durumda once conflictleri cozuyoruz sonrasinda bu PR'lari merge ediyoruz. Direkt olarak
 o branchta calisabilirsiniz. Ayri PR acmaniza gerek yok. (Hatta PR sayfasinda klavyede `.` tusuna basip ve web editorde bile calisabilirsiniz.)
 5. Maintainer olarak ceviri yapabilirsiniz. Fork uzerinde calismaniza gerek yok. Direkt olarak bir branch acip ceviri
